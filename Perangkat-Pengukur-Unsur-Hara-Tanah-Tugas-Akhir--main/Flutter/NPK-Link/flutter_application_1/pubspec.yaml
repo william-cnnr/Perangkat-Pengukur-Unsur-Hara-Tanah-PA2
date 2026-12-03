@@ -1,0 +1,32 @@
+name: flutter_application_1
+description: "A new Flutter project."
+publish_to: 'none'
+version: 0.1.0
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # UI & Icons
+  cupertino_icons: ^1.0.2
+  fl_chart: ^0.68.0
+
+  # Komunikasi & Data
+  flutter_blue_plus: ^1.31.20
+  provider: ^6.0.5
+  permission_handler: ^11.3.1
+  http: ^1.1.0
+  intl: ^0.18.1
+  geolocator: ^10.1.0
+  shared_preferences: ^2.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
